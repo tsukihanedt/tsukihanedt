@@ -6,7 +6,7 @@
 
 月光落在窗边，代码写在星光里。
 
-[![My little nook](https://img.shields.io/badge/☾_我的小窝-Visit-9B87D8?style=for-the-badge)](https://tsukihane.cc.cd/)
+[![My little nook](https://img.shields.io/badge/☾_我的小窝-Visit-9B87D8?style=for-the-badge)](https://tsukihanedt.github.io/)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 | Project | Status |
 | :--- | :--- |
-| 🏡 [月羽的小窝 · Tsukihane's Nook](https://tsukihane.cc.cd/) | Online · 3D room |
+| 🏡 [月羽的小窝 · Tsukihane's Nook](https://tsukihanedt.github.io/) | Online · 3D room |
 | 🐉 月羽的原创 3D 形象 | In development · rigging & animation |
 | 🌙 Creative coding experiments | Slowly growing |
 
